@@ -1,21 +1,5 @@
-# manifest:
-#   remotes:
-#     - name: zmkfirmware
-#       url-base: https://github.com/petejohanson
-#     - name: inorichi
-#       url-base: https://github.com/inorichi
-#   projects:
-#     - name: zmk
-#       remote: zmkfirmware
-#       revision: feat/pointers-move-scroll
-#       import: app/west.yml
-#     - name: zmk-pmw3610-driver
-#       remote: inorichi
-#       revision: main
-#   self:
-#     path: config
-
-#defaultの設定
+# Reproduction of the May 2025 build (the era of init_firmware/*.uf2):
+# the same sources the vendor used, pinned to the commits of 2025-05-05.
 manifest:
   remotes:
     - name: zmkfirmware
@@ -27,35 +11,13 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      revision: ad6a181d7ec34fb6e31134f6bb991a9b2d0b8f78
       import: app/west.yml
     - name: zmk-pmw3610-driver
       remote: inorichi
-      revision: main
+      revision: 1d9c2c68ca76012e1b1e5f6ef02fa5eadc4ca399
     - name: zmk-rgbled-widget
       remote: caksoylar
-      revision: main
+      revision: 8f5c82a2ec32eee338016f09664bd130b5126e99
   self:
     path: config
-
-  # manifest:
-  # remotes:
-  #   - name: ImSota
-  #     url-base: https://github.com/ImSota
-  #   - name: inorichi
-  #     url-base: https://github.com/inorichi
-  #   - name: caksoylar
-  #     url-base: https://github.com/caksoylar
-  # projects:
-  #   - name: zmk
-  #     remote: ImSota
-  #     revision: main
-  #     import: app/west.yml
-  #   - name: zmk-pmw3610-driver
-  #     remote: inorichi
-  #     revision: main
-  #   - name: zmk-rgbled-widget
-  #     remote: caksoylar
-  #     revision: main
-  # self:
-  #   path: config
