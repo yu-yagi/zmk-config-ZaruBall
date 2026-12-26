@@ -35,10 +35,10 @@
         &zip_temp_layer MOUSE_L 500   // 500ms 止まったら元のレイヤーへ
     >;
     // ---- ポインタ速度テスト用: Raise(Enter長押し)+1..5 で切り替え ----
-    spd075 { layers = <5>; input-processors = <&zip_xy_scaler 3 4>; process-next; };   // x0.75
-    spd150 { layers = <6>; input-processors = <&zip_xy_scaler 3 2>; process-next; };   // x1.5
-    spd200 { layers = <7>; input-processors = <&zip_xy_scaler 2 1>; process-next; };   // x2
-    spd300 { layers = <8>; input-processors = <&zip_xy_scaler 3 1>; process-next; };   // x3
+    spd400 { layers = <5>; input-processors = <&zip_xy_scaler 2 3>; process-next; };   // CPI 400
+    spd600 { layers = <6>; input-processors = <&zip_xy_scaler 1 1>; process-next; };   // CPI 600
+    spd800 { layers = <7>; input-processors = <&zip_xy_scaler 4 3>; process-next; };   // CPI 800
+    spd1000 { layers = <8>; input-processors = <&zip_xy_scaler 5 3>; process-next; };   // CPI 1000
     scroller {
         layers = <SCROLL_L>;
         input-processors = <
@@ -201,9 +201,9 @@
             >;
         };
 
-        spd075_layer { display-name = "x0.75"; bindings = < TRANS77 >; };
-        spd150_layer { display-name = "x1.5";  bindings = < TRANS77 >; };
-        spd200_layer { display-name = "x2";    bindings = < TRANS77 >; };
-        spd300_layer { display-name = "x3";    bindings = < TRANS77 >; };
+        spd075_layer { display-name = "400"; bindings = < TRANS77 >; };
+        spd150_layer { display-name = "600";  bindings = < TRANS77 >; };
+        spd200_layer { display-name = "800";    bindings = < TRANS77 >; };
+        spd300_layer { display-name = "1000";    bindings = < TRANS77 >; };
     };
 };
