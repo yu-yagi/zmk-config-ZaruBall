@@ -29,8 +29,17 @@
 
 // トラックボールの設定
 &trackball_listener {
+    // Mouse レイヤー以外ではポインタを動かさない（移動量を 0 倍にする）
     input-processors = <
-        &zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
+        &zip_xy_scaler 0 1
+    >;
+    pointer {
+        layers = <MOUSE_L>;
+        input-processors = <
+            &zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
+        >;
+    };
+| INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
     >;
     scroller {
         layers = <SCROLL_L>;
